@@ -1,0 +1,286 @@
+{
+  "project": "Maya",
+  "version": "5.2.83",
+  "generated": "2026-12-29",
+  "licences": [
+    {
+      "id": "mit",
+      "name": "MIT License",
+      "spdx": "MIT",
+      "short": "Short, permissive licence. Use it freely, keep the notice, no warranty.",
+      "canonical": "licenses/mit/mit-license.txt",
+      "sources": ["Apache-2.0", "BSD-3-Clause"],
+      "summary": {
+        "permissions": ["Commercial use", "Modification", "Distribution", "Private use", "Sublicensing"],
+        "conditions": ["License and copyright notice must be included"],
+        "limitations": ["No warranty", "No liability", "No trademark rights"]
+      },
+      "components": [
+        {
+          "name": "DTLN-aec",
+          "use": "The pretrained echo-cancellation models (128 units), used as published.",
+          "copyright": "Copyright (c) 2020 Nils L. Westhausen.",
+          "notices": ["licenses/mit/dtln-aec-mit.txt"],
+          "links": [{ "label": "breizhn/DTLN-aec", "url": "https://github.com/breizhn/DTLN-aec" }]
+        },
+        {
+          "name": "Fluent Emoji",
+          "use": "The 3D helper characters.",
+          "copyright": "Copyright (c) Microsoft Corporation.",
+          "notices": ["licenses/mit/fluentui-emoji-mit.txt"],
+          "links": [{ "label": "microsoft/fluentui-emoji", "url": "https://github.com/microsoft/fluentui-emoji" }]
+        },
+        {
+          "name": "ONNX Runtime 1.20.0",
+          "use": "On-device inference runtime. Third-party notices are bundled separately.",
+          "copyright": "Copyright (c) Microsoft Corporation.",
+          "notices": [
+            "licenses/mit/onnxruntime-mit.txt",
+            "licenses/mit/onnxruntime-third-party.txt"
+          ],
+          "links": [{ "label": "microsoft/onnxruntime", "url": "https://github.com/microsoft/onnxruntime" }]
+        },
+        {
+          "name": "Pocket TTS — code",
+          "use": "Source code of the Kyutai Pocket TTS model. The model weights are CC BY 4.0.",
+          "copyright": "© Kyutai. Authors: Manu Orsini*, Simon Rouard*, Gabriel De Marmiesse*, Václav Volhejn, Neil Zeghidour, Alexandre Défossez (*equal contribution).",
+          "notices": ["licenses/mit/kyutai-pocket-tts-code-mit.txt"],
+          "links": [
+            { "label": "kyutai-labs/pocket-tts", "url": "https://github.com/kyutai-labs/pocket-tts" },
+            { "label": "Model card", "url": "https://huggingface.co/kyutai/pocket-tts" }
+          ],
+          "mixed": [{ "id": "cc-by-4.0", "label": "Model weights are CC BY 4.0" }]
+        },
+        {
+          "name": "PocketTTS.cpp",
+          "use": "Used in a modified form.",
+          "copyright": "Copyright (c) 2026 VolgaGerm.",
+          "notices": ["licenses/mit/pockettts-cpp-mit.txt"],
+          "links": [{ "label": "VolgaGerm/PocketTTS.cpp", "url": "https://github.com/VolgaGerm/PocketTTS.cpp" }]
+        },
+        {
+          "name": "Indus Pocket TTS text normaliser — code",
+          "use": "The rules for reading Hindi numbers aloud are adapted from it. Model weights in the same repository are CC BY 4.0.",
+          "copyright": "Indus Labs.",
+          "notices": ["licenses/mit/indus-pocket-tts-licence.txt"],
+          "links": [{ "label": "Indus-Labs/indus-pocket-tts", "url": "https://huggingface.co/Indus-Labs/indus-pocket-tts" }],
+          "mixed": [{ "id": "cc-by-4.0", "label": "Model weights are CC BY 4.0" }]
+        }
+      ]
+    },
+    {
+      "id": "isc",
+      "name": "ISC License",
+      "spdx": "ISC",
+      "short": "Functionally equivalent to MIT, in fewer words. Keep the notice, no warranty.",
+      "canonical": "licenses/isc/isc-license.txt",
+      "sources": [],
+      "summary": {
+        "permissions": ["Commercial use", "Modification", "Distribution", "Private use"],
+        "conditions": ["Copyright notice and permission notice must appear in all copies"],
+        "limitations": ["No warranty", "No liability"]
+      },
+      "components": [
+        {
+          "name": "Lucide icons",
+          "use": "Line icon set. Icons derived from Feather remain under the MIT License (Cole Bemis, 2013-present).",
+          "copyright": "Copyright (c) 2026 Lucide Icons and Contributors. Portions derived from Feather, Copyright (c) 2013-present Cole Bemis (MIT).",
+          "notices": ["licenses/isc/lucide-isc.txt"],
+          "links": [{ "label": "lucide-icons/lucide", "url": "https://github.com/lucide-icons/lucide" }]
+        }
+      ]
+    },
+    {
+      "id": "ofl",
+      "name": "SIL Open Font License 1.1",
+      "spdx": "OFL-1.1",
+      "short": "Free fonts: use, study, modify and redistribute, but keep fonts under OFL.",
+      "canonical": "licenses/ofl/jetbrains-mono-ofl.txt",
+      "sources": [],
+      "summary": {
+        "permissions": ["Use in commercial products", "Embedding in apps and documents", "Modification and redistribution"],
+        "conditions": ["Copyright notice and licence included with the font", "Modified fonts must not use the Reserved Font Name", "Derivative fonts must also be OFL"],
+        "limitations": ["Fonts cannot be sold by themselves", "No warranty"]
+      },
+      "components": [
+        {
+          "name": "JetBrains Mono",
+          "use": "The Terminal page's typeface.",
+          "copyright": "Copyright 2020 The JetBrains Mono Project Authors.",
+          "notices": ["licenses/ofl/jetbrains-mono-ofl.txt"],
+          "links": [{ "label": "JetBrains/JetBrainsMono", "url": "https://github.com/JetBrains/JetBrainsMono" }]
+        },
+        {
+          "name": "Lilita One",
+          "use": "The Game Zone's display typeface.",
+          "copyright": "Copyright (c) 2011 Juan Montoreano (juan@remolacha.biz), with Reserved Font Name Lilita.",
+          "notices": ["licenses/ofl/lilita-one-ofl.txt"],
+          "links": [{ "label": "Lilita One on Google Fonts", "url": "https://fonts.google.com/specimen/Lilita+One" }]
+        },
+        {
+          "name": "Nunito",
+          "use": "The app's typeface.",
+          "copyright": "Copyright 2014 The Nunito Project Authors.",
+          "notices": ["licenses/ofl/nunito-ofl.txt"],
+          "links": [{ "label": "googlefonts/nunito", "url": "https://github.com/googlefonts/nunito" }]
+        },
+        {
+          "name": "Rajdhani",
+          "use": "The typeface of the first-run setup.",
+          "copyright": "Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com).",
+          "notices": ["licenses/ofl/rajdhani-ofl.txt"],
+          "links": [{ "label": "itfoundry/rajdhani", "url": "https://github.com/itfoundry/rajdhani" }]
+        }
+      ]
+    },
+    {
+      "id": "apache",
+      "name": "Apache License 2.0",
+      "spdx": "Apache-2.0",
+      "short": "Permissive with an explicit patent grant and notice requirements.",
+      "canonical": "licenses/apache/apache-2.0.txt",
+      "sources": ["BSD-3-Clause", "BSD-2-Clause", "Apache-2.0"],
+      "summary": {
+        "permissions": ["Commercial use", "Modification", "Distribution", "Patent use", "Private use"],
+        "conditions": ["License and copyright notice", "State changes in modified files", "Include NOTICE file if present"],
+        "limitations": ["No warranty", "No liability", "No trademark rights"]
+      },
+      "components": [
+        {
+          "name": "SentencePiece 0.2.1",
+          "use": "Tokenisation runtime. Bundles third-party components under BSD and Apache licences.",
+          "copyright": "Copyright 2016 Google Inc.",
+          "notices": [
+            "licenses/apache/apache-2.0.txt",
+            "licenses/apache/sentencepiece-third-party.txt"
+          ],
+          "links": [{ "label": "google/sentencepiece", "url": "https://github.com/google/sentencepiece" }],
+          "mixed": [{ "id": "bsd-3-clause", "label": "Includes BSD-licensed components" }]
+        },
+        {
+          "name": "YAMNet",
+          "use": "Sound classifier that hears a laugh or crying besides the words; weights stored as 8-bit numbers.",
+          "copyright": "Copyright 2019 The TensorFlow Authors.",
+          "notices": ["licenses/apache/apache-2.0.txt"],
+          "links": [{ "label": "YAMNet on TensorFlow Models", "url": "https://github.com/tensorflow/models/tree/master/research/audioset/yamnet" }]
+        },
+        {
+          "name": "3D-Speaker ERes2NetV2",
+          "use": "Speaker verification model trained further on Indian speech.",
+          "copyright": "Alibaba Speech Lab (3D-Speaker), model iic/speech_eres2netv2_sv_zh-cn_16k-common.",
+          "notices": ["licenses/apache/apache-2.0.txt"],
+          "links": [
+            { "label": "Model on ModelScope", "url": "https://modelscope.cn/models/iic/speech_eres2netv2_sv_zh-cn_16k-common" },
+            { "label": "modelscope/3D-Speaker", "url": "https://github.com/modelscope/3D-Speaker" }
+          ]
+        },
+        {
+          "name": "EmbeddingGemma 2",
+          "use": "Embedding model for Smart Memory Search (4-bit ONNX form). Changed for the app: embedding table retyped for ONNX Runtime 1.20 and tokenizer rewritten as a compact file. Google DeepMind has not reviewed or endorsed the app; Gemma Prohibited Use Policy applies.",
+          "copyright": "Google DeepMind.",
+          "notices": ["licenses/apache/apache-2.0.txt"],
+          "links": [
+            { "label": "google/embeddinggemma-2", "url": "https://huggingface.co/google/embeddinggemma-2" },
+            { "label": "Gemma licence", "url": "https://ai.google.dev/gemma/docs/gemma_4_license" },
+            { "label": "Prohibited Use Policy", "url": "https://ai.google.dev/gemma/prohibited_use_policy" }
+          ]
+        },
+        {
+          "name": "WebRTC third-party components",
+          "use": "Taken from pywebrtc-audio 0.2.0. Includes the Ooura FFT (Copyright Takuya OOURA, 1996-2001) and Abseil (Copyright 2017 The Abseil Authors, Apache License 2.0).",
+          "copyright": "Copyright Amazon.com, Inc. or its affiliates (pywebrtc-audio 0.2.0).",
+          "notices": ["licenses/apache/webrtc-third-party.txt"],
+          "links": [{ "label": "strands-labs/pywebrtc-audio", "url": "https://github.com/strands-labs/pywebrtc-audio" }]
+        }
+      ]
+    },
+    {
+      "id": "cc-by-4.0",
+      "name": "Creative Commons Attribution 4.0 International",
+      "spdx": "CC-BY-4.0",
+      "short": "Share and adapt freely, including commercially, with attribution.",
+      "canonical": "licenses/cc-by-4.0/cc-by-4.0.txt",
+      "sources": ["CC-BY-4.0"],
+      "summary": {
+        "permissions": ["Share — copy and redistribute", "Adapt — remix, transform and build upon"],
+        "conditions": ["Attribution — give appropriate credit, link the licence, indicate changes", "No additional restrictions on others"],
+        "limitations": ["No warranty", "No endorsement by the authors", "Model-specific terms may also apply"]
+      },
+      "components": [
+        {
+          "name": "Pocket TTS (model weights)",
+          "use": "The Pocket TTS speech model. Described in the paper \"Continuous Audio Language Models\" (arXiv:2509.06926). Code is MIT.",
+          "copyright": "© Kyutai.",
+          "notices": ["licenses/cc-by-4.0/cc-by-4.0.txt"],
+          "links": [
+            { "label": "Model card", "url": "https://huggingface.co/kyutai/pocket-tts" },
+            { "label": "Licence", "url": "https://creativecommons.org/licenses/by/4.0/" }
+          ],
+          "mixed": [{ "id": "mit", "label": "Code is MIT" }]
+        },
+        {
+          "name": "Pocket TTS Hindi (model weights)",
+          "use": "Fine-tuned Hindi and Hinglish model. ONNX conversion by Jim Grimsby Jr. (Sonata Sherpa Voices). Training data: AI4Bharat IndicVoices and AI4Bharat Kathbath, CC BY 4.0.",
+          "copyright": "Pocket TTS Hindi by Saryps Labs, based on Kyutai Pocket TTS.",
+          "notices": ["licenses/cc-by-4.0/pocket-tts-hindi-notice.txt"],
+          "links": [
+            { "label": "saryps-labs/pocket-tts-hindi", "url": "https://huggingface.co/saryps-labs/pocket-tts-hindi" },
+            { "label": "Licence text", "url": "https://creativecommons.org/licenses/by/4.0/legalcode" }
+          ]
+        },
+        {
+          "name": "Vaani dataset",
+          "use": "Speech with speaker labels, used to train the speaker model.",
+          "copyright": "Indian Institute of Science (IISc) and ARTPARK, with Google.",
+          "notices": ["licenses/cc-by-4.0/cc-by-4.0.txt"],
+          "links": [{ "label": "Vaani dataset", "url": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani" }]
+        },
+        {
+          "name": "IndicVoices dataset",
+          "use": "Speech with speaker labels, used to train the speaker model.",
+          "copyright": "AI4Bharat (IIT Madras).",
+          "notices": ["licenses/cc-by-4.0/cc-by-4.0.txt"],
+          "links": [{ "label": "IndicVoices dataset", "url": "https://huggingface.co/datasets/ai4bharat/IndicVoices" }]
+        },
+        {
+          "name": "Hunter TTS voice",
+          "use": "Fine-tuned from Pocket TTS Hindi by Saryps Labs (based on Pocket TTS by Kyutai). Both are CC BY 4.0. Changed for the app: trained on more speech, then converted and compressed. Kyutai, Saryps Labs and AI4Bharat have not reviewed or endorsed the app or its voice. The licence provides the original models as they are, without warranties.",
+          "copyright": "Derived from Pocket TTS (Kyutai) and Pocket TTS Hindi (Saryps Labs).",
+          "notices": ["licenses/cc-by-4.0/cc-by-4.0.txt"],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "bsd-3-clause",
+      "name": "BSD 3-Clause License",
+      "spdx": "BSD-3-Clause",
+      "short": "Permissive with a no-endorsement clause. WebRTC adds a patent grant.",
+      "canonical": "licenses/bsd-3-clause/webrtc-bsd-3.txt",
+      "sources": [],
+      "summary": {
+        "permissions": ["Commercial use", "Modification", "Distribution", "Private use", "Patent grant (WebRTC)"],
+        "conditions": ["Keep copyright notice and licence text", "Do not use project names to endorse products"],
+        "limitations": ["No warranty", "No liability"]
+      },
+      "components": [
+        {
+          "name": "WebRTC AEC3",
+          "use": "Echo cancellation. Includes the Ooura FFT and Abseil under Apache-2.0 (see Apache page).",
+          "copyright": "Copyright (c) 2011, The WebRTC project authors. All rights reserved.",
+          "notices": ["licenses/bsd-3-clause/webrtc-bsd-3.txt"],
+          "links": [{ "label": "WebRTC source", "url": "https://webrtc.googlesource.com/src" }],
+          "mixed": [{ "id": "apache", "label": "Third-party components under Apache-2.0 / BSD" }]
+        },
+        {
+          "name": "Protocol Buffers & Darts-clone (inside SentencePiece)",
+          "use": "Third-party components listed in the SentencePiece notice file: Protocol Buffers (BSD 3-Clause, Copyright 2008 Google Inc.) and Darts-clone (BSD, Copyright (c) 2008-2011 Susumu Yata).",
+          "copyright": "Copyright 2008 Google Inc.; Copyright (c) 2008-2011 Susumu Yata.",
+          "notices": ["licenses/apache/sentencepiece-third-party.txt"],
+          "links": [{ "label": "google/sentencepiece", "url": "https://github.com/google/sentencepiece" }],
+          "mixed": [{ "id": "apache", "label": "SentencePiece itself is Apache-2.0" }]
+        }
+      ]
+    }
+  ]
+}
